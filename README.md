@@ -6,4 +6,4 @@ When Developing software, I interpret user needs by turning them into clear user
 
 I approach development through iterative improvement. Agile processes like sprint planning, daily stand-ups, and retrospectives help break work into smaller steps, adapt to changes and deliver features efficiently. I plan to continue using these practices in future development projects to maintain steady progress while continuously improving the product. 
 
-Being a good team member in software development goes beyond writing code. It requires communication, collaboration, and accountability. Supporting teammates, sharing updates, and adapting when priorities shift ensures the team succeeds together. Good teamwork helps deliver quality software on time and fosters a productive work environment. yes
+Being a good team member in software development goes beyond writing code. It requires communication, collaboration, and accountability. Supporting teammates, sharing updates, and adapting when priorities shift ensures the team succeeds together. Good teamwork helps deliver quality software on time and fosters a productive work environment.
